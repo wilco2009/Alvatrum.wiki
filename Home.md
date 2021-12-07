@@ -7,4 +7,4 @@ Yet another spectrum emulator totally written in Pascal.
 
 [User Manual](https://github.com/wilco2009/Alvatrum/wiki/ALVATRUM-User-manual)
 
-Manual de Usuario
+[Manual de Usuario](https://github.com/wilco2009/Alvatrum/wiki/ALVATRUM-User-manual)
