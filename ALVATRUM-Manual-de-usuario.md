@@ -50,5 +50,13 @@ De arriba a abajo la funcionalidad de los botones de la barra lateral es la sigu
 
 ![](https://lh3.googleusercontent.com/cDek55BXGQEBZzyReSZznpFw8U12wl23ggT4oiC3S-J-TFDTsODa0foGA66qVyRa5CEpKZUF2Dfe29-w4jZ_BNkzwCsEp2zhkgkZS80kNN8gHfoFYXpDJmLvxwhfhPNvjdHfa55J_w=w640) Mostrar/Ocultar las opciones de sonido
 
+## La vista de depuración
 
+![](https://lh3.googleusercontent.com/YXEwnGkjgQpLJ7Zaoa9Rlr4wBLMwr_99W33iTV1xU8OoQtu3oLOy5bDE7Y7iowQ0RX42G1t5f57tUkNWySeMJ4uB8GcBIGYncYdU5RqnzxlbM68poAXIGzl0S8IedGhVhgeOu9ZqYQ=w640)
+
+![](https://lh3.googleusercontent.com/9KGQlgB611uaguGYtHF4tVNMz9mUXIVku_uxzGW0XGdeCBalEia0GauhzL76RQKxv58XLBjwHL1g4AtVOS4P8UfW55o0vpHhY2v5kiYHfHRYFfOUuqfbsL9krAhzGd8vtPoERGGd0w=w640)
+
+![](https://lh3.googleusercontent.com/4J8k0giujKco1GOudUCXy97Q45JcfMirXwzcUO37lSCQVCGHigSyBrK9ioFIafuBSt48rdYBJt_bdfUcZSCsG0-e6V5uHyHsVxTJproFmtjWHB3FUC2bax6rpnVgDiitLTc-6mt0RA=w640)
+
+![](https://lh3.googleusercontent.com/ATtyC45AuIHx__p-fwO_hzXkaM-qNMAqiT3GyfM8oeiqoaWdWpIf4KMA5g1ekYUWAJ9s3gOybqjZfviFYi8UL7z-qZPk4TVNHsSrN-fmcmYsAJ8EeKL_EWuOnymFQlY3p24cYt2Q_A=w640)
 
