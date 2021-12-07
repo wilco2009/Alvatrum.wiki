@@ -7,7 +7,11 @@ Yo soy un entusiasta del Pascal. En mi opinión es un gran lenguaje de programac
 
 ## La ventana principal
 ![](https://lh3.googleusercontent.com/eTl4JvfN7q99LvhsYiRM10aWenEVAjyZRi_ZtgGv9S_psKF4QhvtcDtu_HA7ukONVRJoMQvbRkdAsHC_9TFWygIiS8M7FjSmC9qhZm2e_eqSxvS8FWOfTQYSjJz5Hb3BTiZ4328B1g=w640)
+
 En la pantalla principal podemos distinguir tres zonas principales:
 * El área de emulación: Zona donde se ejecuta la emulación de spectrum
 * La botonera inferior: Donde tenemos acceso rápido a las funciones principales del emulador
 * La botonera lateral: Nos permite acceder a los diferentes cuadros de dialogo con el resto de las funcionalidades del emulador.
+
+Notese el recuadro de puntos que se puede ver alrededor de la zona de emulación. Si está presente significa que el foco del cuadro de dialogo está sobre la pantalla de emulación, si no está presente las pulsaciones del teclado no llegarán a la emulación.
+Para poner el foco en la zona de emulación simplemente deberemos pinchar en cualquier zona de esta.
