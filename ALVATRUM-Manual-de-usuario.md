@@ -52,7 +52,20 @@ De arriba a abajo la funcionalidad de los botones de la barra lateral es la sigu
 
 ## La vista de depuración
 
+La vista de depuración consiste en dos partes. La parte superior es común para todas las vistas y muestra el estado de los registros del Z80, el contenido de la pila y la instrucción actual, mientras que la parte inferior es seleccionable mediante los botones 1 al 4 que hay en la parte derecha de la pantalla. Usando estos botones podemos acceder a un total de cuatro vistas: Visor de memoria, Monitor de estado, Visor de instrucciones, Breakpoints.
+
+Adicionalmente, pinchando con el ratón en el valor de cualquier registro podremos modificar su valor a voluntad.
+
 ![](https://lh3.googleusercontent.com/YXEwnGkjgQpLJ7Zaoa9Rlr4wBLMwr_99W33iTV1xU8OoQtu3oLOy5bDE7Y7iowQ0RX42G1t5f57tUkNWySeMJ4uB8GcBIGYncYdU5RqnzxlbM68poAXIGzl0S8IedGhVhgeOu9ZqYQ=w640)
+
+![](https://lh3.googleusercontent.com/a1wwwGxUK74-hRV2YBXzgXdY525qfIW7NfH9R4nhYo_LkRWKZAMU_jg1D66f6g7wVGGrybSs1QWPDlLXj_G67NSzW8ccx8issyud6zjvCyhO30PWBRdIMWxDQzjg3HqRcV7xJGbTIw=w640)
+En esta primera vista podemos poner puntos de interrupción simples (breakpoints), poniendo la dirección de interrupción en el primer recuadro de la izquierda. Tanto esta casilla como el resto de las casillas numéricas del emulador permiten la introducción de valores en decimal (por defecto) o hexadecimal anteponiendo el prefijo "x" al numero en cuestión. Pulsando "Enter" o presionando "SET" asignaremos el punto de interrupción, y pulsando el botón "CLR" lo borraremos.
+
+![](https://lh3.googleusercontent.com/8T5BsCr7-v0eIKlLux2euz2W4XyYmEsgRH062xV2iL5rOozaow6qprAbupDStowUhjOrH5dFMLi_HxjhvrgnB82CinppKz0yf2ocONM50la_9Hpxwx6tYbXYsljcqVtBGxB_WWKV_A=w640)
+Inmediatamente a la derecha del área de breakpoint encontramos dos valores, el primero de ellos con la información sobre el número de TSTATES desde el ultimo VSYNC y el segundo corresponde al número de TSTATES desde el último reset.
+
+![](https://lh3.googleusercontent.com/NI8BaEvYWU18kUS0l7tI7I79qpU-FjBtancwJnRYhoVPwbN99eQ3WHEcDezklhUDMtY2HytaImW__QDtwaBAtzKLHhfEZeiMdn5-uaRu2Hlt1Oc3P6q6POBLq2rAOEOeLJzBL-VRdw=w640)
+Abajo de las dos areas anteriores
 
 ![](https://lh3.googleusercontent.com/9KGQlgB611uaguGYtHF4tVNMz9mUXIVku_uxzGW0XGdeCBalEia0GauhzL76RQKxv58XLBjwHL1g4AtVOS4P8UfW55o0vpHhY2v5kiYHfHRYFfOUuqfbsL9krAhzGd8vtPoERGGd0w=w640)
 
