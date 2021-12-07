@@ -65,7 +65,21 @@ En esta primera vista podemos poner puntos de interrupción simples (breakpoints
 Inmediatamente a la derecha del área de breakpoint encontramos dos valores, el primero de ellos con la información sobre el número de TSTATES desde el ultimo VSYNC y el segundo corresponde al número de TSTATES desde el último reset.
 
 ![](https://lh3.googleusercontent.com/NI8BaEvYWU18kUS0l7tI7I79qpU-FjBtancwJnRYhoVPwbN99eQ3WHEcDezklhUDMtY2HytaImW__QDtwaBAtzKLHhfEZeiMdn5-uaRu2Hlt1Oc3P6q6POBLq2rAOEOeLJzBL-VRdw=w640)
-Abajo de las dos areas anteriores
+Abajo de las dos áreas anteriores nos encontramos con el visualizador/editor de memoria, que nos permitirirá visualizar 256 bytes del contenido de la memoria del spectrum, comenzando a partir de la dirección de memoria que especifiquemos.
+Podemos elegir el origen de la visualización haciendo uso del panel que encontramos a la derecha del visualizador:
+
+* Si tenemos seleccionada la opción PTR, el visualizador comenzará en la dirección que asignemos en el cuadro de arriba del panel (recordemos que los numeros los pondremos en decimal o en hexadecimal anteponiendo la letra "x").
+* Si seleccionamos la opción IX, el visualizador comenzará a partir de la dirección resultante de restar 127 al contenido del registro IX
+* Si seleccionamos la opción IY, el visualizador comenzará a partir de la dirección resultante de restar 127 al contenido del registro IY
+
+En cualquiera de los tres casos, quedará coloreada en azul la posición de memoria tomada como referencia, es decir, la seleccionada en la casilla en el caso de PTR, o en los otros dos casos la dirección contenida en el registro IX o en el registro IY respectivamente.
+
+También podremos cambiar el origen del visor de memoria pinchando sobre las etiquetas (BC), (DE), (HL), IX, IY, PC, o pinchando sobre la pila.
+
+En la parte inferior de este panel, podemos encontrar dos casillas de selección:
+* La casilla ASCII nos cambiará entre modo de visualización hexadecimal y de texto
+* Si tenemos marcada la opción WRITE, podremos modificar el contenido de las posiciones de memoria visualizadas.
+
 
 ![](https://lh3.googleusercontent.com/TzQ51E3iZjPIcvIlw3uQDKJoehWOm0zrXLQF0hBNCVIUqWw-xDeEy_J6UWqa4bkgiwJRWxDSbbp8lyQSZzBE48874QcgNX-36VY0fq4Evui2XR0dXeTthHmau5UU2NAGzaqkyQWZEA=w640)
 
