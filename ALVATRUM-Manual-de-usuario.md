@@ -21,5 +21,34 @@ Para poner el foco en la zona de emulación simplemente deberemos pinchar sobre 
 
 De izquierda a derecha la funcionalidad de los botones de la barra inferior es la siguiente:
 
-![](https://lh3.googleusercontent.com/ODddqGL0qLd6W8y5zU7lmPS9BfkJZt-NiLY_WSVi7Pb9PGg4fpr1n45kjtDizpBysy1FEa4KaGWrbMnUinNJ9J7MYQgJO7624wxl_JbUwYwQsVITJzZtG2wpJJNJL0-qBhVg_UbZUw=w640) ![](https://lh3.googleusercontent.com/gk8Jm0JYuWS0ZGNHG8sMFxS7ekA_CnoacIxbouQ0L9ab3x9LEQa2Jo9CmdIvKT_l_XHA-Ds7c4MpcAQOUCeldhdx3WFIFL7xA9oojFWlZgKsdpNC58Vab5ecDMz0MC7RRUfu5NaiXA=w640) iniciar/pausar la emulación
+![](https://lh3.googleusercontent.com/gk8Jm0JYuWS0ZGNHG8sMFxS7ekA_CnoacIxbouQ0L9ab3x9LEQa2Jo9CmdIvKT_l_XHA-Ds7c4MpcAQOUCeldhdx3WFIFL7xA9oojFWlZgKsdpNC58Vab5ecDMz0MC7RRUfu5NaiXA=w640) ![](https://lh3.googleusercontent.com/ODddqGL0qLd6W8y5zU7lmPS9BfkJZt-NiLY_WSVi7Pb9PGg4fpr1n45kjtDizpBysy1FEa4KaGWrbMnUinNJ9J7MYQgJO7624wxl_JbUwYwQsVITJzZtG2wpJJNJL0-qBhVg_UbZUw=w640) Pausar la emulación y entrar en modo depuración / reiniciar la emulación
+
 ![](https://lh3.googleusercontent.com/__Wv9mRZw8GBB4ZKwFO8tUalB4n5e0q4OcCLiL778Ag2RnUIEPe5j3D1FFKDrXvlde__Kqqme7X1KhLjg0DmH_wMxEj_oEJBJq53mv9m_1AOIZ5aIHGNOUCszMlDbUpJhVox4L15Jg=w640) Hacer un reset
+
+![](https://lh3.googleusercontent.com/mO40JRxdre-w4SiA4wPaELJLTYicnxjnj4tGizEv2gtyMvTNitxHcXfzHe9SgzKYNrvknHPnU-CKMjlaXM9BgtMLXO2LaJMR7Y1jKZULAph-jSP-nyjNvRV1NL-DRsDAEJs2SANyCA=w640) Avanzar una instrucción (En modo depuración)
+
+![](https://lh3.googleusercontent.com/qNaM0jvHy6zt7kwmfRBHqQzGHK4fx3GoL96BjN2GpjRRmTScyCA00u7jPT00hqFRfUHSQdT9NMJtyozrIExWvU-tGD7-fqJtTtzQSRIbNoL71NUEq0qomGcKDlG9VviNic6VtMfTZA=w640) Ejecutar hasta la siguiente instrucción, pasando de largo subrutinas y saltos.
+
+![](https://lh3.googleusercontent.com/ArLYzYRcenoBUzL2qCHZS6fVHqQptlGzRM_91xiHqLmGAbY35VgyFU4iibezn-iKtHraPyXeHg7uIzkATCBFWmivVqTBSf0hcJMhMm5j8wxyltucOjuYk80zMT8LkVbvGyDxgk2OMQ=s48-p-k) Zoom out
+
+![](https://lh3.googleusercontent.com/lDDb-YsbaBvoNS79feKKlsrXVtjqDL6-clxcS_ET4Ws-d8fyA_ZrD_9DtIowetI_LaHzOaGcoyy5dRb6MnTdiluwj8qa109IJy_z16reo6DbpeOFkYeXJdRuQvwTcYo8xJ9aTD6sEA=w640) Zoom In
+
+![](https://lh3.googleusercontent.com/SZhb0-BGVDZN_jZ1oGwPK8dPE9qA3J2ucd52QbRCdPG4kTMukhO6SlNy4YB56fJAt5t_phQTmos-JE34dvJnJ5qcOO38fMarAeC6CqhWJLPRVy83DeZ20l9KKoU3_52C5n9ocSkAfg=w640) Refrescar la ventana de emulación.
+
+### La botonera lateral
+![](https://lh3.googleusercontent.com/LlmRbjMyOWzJf8xSY1YXRS4sk-fiJXK0fIxVUbNfkQbqlalGJcltjyyUJsvl2mldWuI38j4fNeWywxlz68MFSZsOZOqC5ZsLSOi44cPRFDCcgqq4dTbXdAg33TMGDfXbrZxPKJeu2w=w640)
+
+De arriba a abajo la funcionalidad de los botones de la barra lateral es la siguiente:
+
+![](https://lh3.googleusercontent.com/zzu9gGCgAFul3wyHYJ2SDGjZEMHkWxVZTjtiAuCUFZs3i-335qGhYVrw17dYdWvU6Z0x2TIuwl6e7o_Xx-TdDHerwulQ2X-H86IUiRBAHwjQEe2qXhf6W7ZsQQf0xatZad0ZrungFQ=w640) Mostrar/Ocultar la ventana de emulación
+
+![](https://lh3.googleusercontent.com/fsWSwNkjeUPm5O0L1enO-c9OzSnJnKXRdYqos9QztjAy64MHdnArGrDhI6Z5atZrbYkY9gUWoSAXKYHgQcHo5XT3VI08ulAEc6LdG0kK8517TnpRdrWPKdtuv2ViEdmbslUeZoG2wg=w640) Mostrar/Ocultar la ventana de medios de almacenamiento. Nos permitirá acceder al computone o la disquetera.
+
+![](https://lh3.googleusercontent.com/xDtx0Qv5C3et1SlA4xFxYWlbS2SEeZIqyJQ8lLuBSbO9Fjs1ZF8PM7SyevBK6COr9IfLW1YWMMlp0tTwmAsGjNUmDah29d8c4v1qXA4v8ReN9CIhqPjfR_FMXOE4fu5kW-OLbQskGw=w640) Mostrar ocultar un teclado de Spectrum practicable.
+
+![](https://lh3.googleusercontent.com/WLV2ATYzMmB1QVCrMbpUN0tzByQNK5BtONqpb-JGiQjWHCGaI8c1B-tCs-xiQYzBN2n-aUFy7RpbzUEGgIi0EN8i3QQSz_P10w1sA3aLknd0ljVS1PIyGWl2zw7eHGDAE-Z3GolltA=w640) Mostrar/Ocultar las opciones de configuración
+
+![](https://lh3.googleusercontent.com/cDek55BXGQEBZzyReSZznpFw8U12wl23ggT4oiC3S-J-TFDTsODa0foGA66qVyRa5CEpKZUF2Dfe29-w4jZ_BNkzwCsEp2zhkgkZS80kNN8gHfoFYXpDJmLvxwhfhPNvjdHfa55J_w=w640) Mostrar/Ocultar las opciones de sonido
+
+
+
