@@ -67,6 +67,8 @@ Inmediatamente a la derecha del área de breakpoint encontramos dos valores, el 
 ![](https://lh3.googleusercontent.com/NI8BaEvYWU18kUS0l7tI7I79qpU-FjBtancwJnRYhoVPwbN99eQ3WHEcDezklhUDMtY2HytaImW__QDtwaBAtzKLHhfEZeiMdn5-uaRu2Hlt1Oc3P6q6POBLq2rAOEOeLJzBL-VRdw=w640)
 Abajo de las dos areas anteriores
 
+![](https://lh3.googleusercontent.com/TzQ51E3iZjPIcvIlw3uQDKJoehWOm0zrXLQF0hBNCVIUqWw-xDeEy_J6UWqa4bkgiwJRWxDSbbp8lyQSZzBE48874QcgNX-36VY0fq4Evui2XR0dXeTthHmau5UU2NAGzaqkyQWZEA=w640)
+
 ![](https://lh3.googleusercontent.com/9KGQlgB611uaguGYtHF4tVNMz9mUXIVku_uxzGW0XGdeCBalEia0GauhzL76RQKxv58XLBjwHL1g4AtVOS4P8UfW55o0vpHhY2v5kiYHfHRYFfOUuqfbsL9krAhzGd8vtPoERGGd0w=w640)
 
 ![](https://lh3.googleusercontent.com/4J8k0giujKco1GOudUCXy97Q45JcfMirXwzcUO37lSCQVCGHigSyBrK9ioFIafuBSt48rdYBJt_bdfUcZSCsG0-e6V5uHyHsVxTJproFmtjWHB3FUC2bax6rpnVgDiitLTc-6mt0RA=w640)
