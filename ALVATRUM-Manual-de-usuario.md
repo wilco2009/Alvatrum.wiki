@@ -13,5 +13,13 @@ En la pantalla principal podemos distinguir tres zonas principales:
 * La botonera inferior: Donde tenemos acceso rápido a las funciones principales del emulador
 * La botonera lateral: Nos permite acceder a los diferentes cuadros de dialogo con el resto de las funcionalidades del emulador.
 
-Notese el recuadro de puntos que se puede ver alrededor de la zona de emulación. Si está presente significa que el foco del cuadro de dialogo está sobre la pantalla de emulación, si no está presente las pulsaciones del teclado no llegarán a la emulación.
-Para poner el foco en la zona de emulación simplemente deberemos pinchar en cualquier zona de esta.
+Notese el recuadro de puntos que se puede ver alrededor de la zona de emulación. Si está presente significa que el foco está sobre la pantalla de emulación, si no está presente las pulsaciones del teclado no llegarán a la emulación.
+Para poner el foco en la zona de emulación simplemente deberemos pinchar sobre esta.
+
+### La botonera inferior
+![](https://lh3.googleusercontent.com/5zuYT6K57XUJV2gDa6sp-JxnxOTn2pBN6lHQLkLaWzcbr5dwVLOWZzDW99bzcl69ZidENfc6L_tYNLhAs1XicvByHfa1W3Seh5Q0kOvv_QYcWuwCos12-Ublj2mxdrYNbrMcuGXM5A=w640)
+
+De izquierda a derecha la funcionalidad de los botones de la barra inferior es la siguiente:
+
+![](https://lh3.googleusercontent.com/ODddqGL0qLd6W8y5zU7lmPS9BfkJZt-NiLY_WSVi7Pb9PGg4fpr1n45kjtDizpBysy1FEa4KaGWrbMnUinNJ9J7MYQgJO7624wxl_JbUwYwQsVITJzZtG2wpJJNJL0-qBhVg_UbZUw=w640) ![](https://lh3.googleusercontent.com/gk8Jm0JYuWS0ZGNHG8sMFxS7ekA_CnoacIxbouQ0L9ab3x9LEQa2Jo9CmdIvKT_l_XHA-Ds7c4MpcAQOUCeldhdx3WFIFL7xA9oojFWlZgKsdpNC58Vab5ecDMz0MC7RRUfu5NaiXA=w640) iniciar/pausar la emulación
+![](https://lh3.googleusercontent.com/__Wv9mRZw8GBB4ZKwFO8tUalB4n5e0q4OcCLiL778Ag2RnUIEPe5j3D1FFKDrXvlde__Kqqme7X1KhLjg0DmH_wMxEj_oEJBJq53mv9m_1AOIZ5aIHGNOUCszMlDbUpJhVox4L15Jg=w640) Hacer un reset
