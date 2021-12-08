@@ -105,4 +105,23 @@ Esta vista nos permitirá visualizar varias lineas de ensamblador comenzando a p
 
 Ya vimos que en la primera de las vistas podíamos añadir un breakpoint muy sencillo, en el que únicamente indicábamos la dirección de interrupción sin ninguna condición adicional.
 En la vista actual podremos especificar múltiples puntos de interrupción complejos, dependientes del contenido de los registros, posiciones de memoria o puertos.
+La disposición del editor es en forma de tabla, pudiendo contener varias lineas de hasta tres condiciones por linea.
+Cada una de las condiciones de una línea se compone de dos operados y un operador de comparación, uniéndose las tres condiciones entre sí por sendos operadores lógicos "Y".
+Por otro lado, el conjunto de lineas de la tabla se unen entre sí por sendos operadores lógicos "O".
+Por ejemplo, la configuración de la imagen de abajo 
 
+![](https://lh3.googleusercontent.com/DylKN1F32TnxffgZzVINu-lAmDaKY2wOBJ_NcZfIH94HQ_guXNx3UW026xCh5fKVGRnGupmQYRnr-UfmgegmFBENuAn5WIvrI7g43qb3MDM9ko-7bgLg01wYtc18ODnnm7ol3yd6hg=w640)
+
+equivale a la operación lógica:
+
+`((BC=$FFFF) AND (DE<>0)) OR (MEM(65535)=6)`
+
+Existe la posibilidad de desactivar una línea haciendo click sobre la primera casilla de la línea, tras lo que aparecerá el rótulo "OFF". Podremos volverla a activar, haciendo click de nuevo sobre ella.
+
+Así mismo disponemos de un botón para borrar la línea seleccionada y otro para insertar más líneas en caso de necesitarlas.
+
+## La vista de medios de almacenamiento
+![](https://lh3.googleusercontent.com/ankxqBZSilAC4paQIw1gZ8fpnDmTHtrLNXGev9jBjlxFzspDveh6d0Y65RlNnWVbp5FZG7jnlUyKkFUxDtmUp4M5nQP40FfsVveemeNihAcu2UFoOkjajxewj500_l_nvRwooPG7PQ=w2400)
+
+Desde la vista de medios de almacenamiento podremos controlar la carga de programas desde cassette yo floppy disk.
+Para los modelos que no soportan disquetera la vista por defecto será un computone, como el de la imagen anterior.
