@@ -168,6 +168,22 @@ Para cargar archivos snapshoots (SP y Z80) utilizaremos los siguientes botones:
 
 ![](https://lh3.googleusercontent.com/VF0_k5705uieszmnze74Kh16TyUoHtuqedYCSho9zJ8n1fNcngUcieF5pfgzQ-UkwV-dA8AgZYHegsEJ8wXtRcD3LbGUv7Xw1zko6NYhc5QSmrHyEvzfakZBX4O14JaSC0YkelKEEw=w2400) Carga un archivo .Z80 o .SNA
 
-### Gestion de discos
+### Vista de gestion de floppies
 ![](https://lh3.googleusercontent.com/WjIk0j3YlJUOvv5GZjMV6QuzQj8yjwqwYifMw-RyHR4HNaTchIF8rS_3SFNDahMk_Ox07IVrb4RpMaXetKekRsyV1xChSqKikBfkV8HYM8M7mREffkSCWed__T6K2Rp-UW7FBCP6VQ=w2400)
 
+La vista de gestion de floppies incorpora dos disqueteras (A y B), aunque tenemos la opción de "desconectar" la disquetera B haciendo click sobre la casilla "EN".
+
+Podemos insertar un disco (o expulsarlo) en cualquiera de las dos disqueteras pulsando sobre el botón de expulsar el disco de la disquetera.
+Podemos tanto leer como escribir sobre los discos, pero el formateo de los mismos no está emulado, por ahora.
+Para evitar escrituras accidentales, existe la posibilidad de marcar la casilla "PROT" que equivale a activar la pestaña de protección del floppy.
+Las escrituras a disco se hacen sobre memoria RAM, por lo que si queremos que perduren después de cerrar el emulador, podemos pulsar el botón ![](https://lh3.googleusercontent.com/w-DcPwT6uSDa7OTqGIuee19K8An62IxRuY8X9EaDsEw-jpYfOY9UKyGP_e8Wa163Sf-BM_ZULD1clID8beBpwT6DlOzvHtARcVwH2OFQPywFXxlBhT51kNNyfLbA--Ibnt6EnDtoIQ=w2400) que volcará el contenido de la RAM en el archivo DSK seleccionado.
+De todas formas el sistema preguntará si deseamos guardar los cambios al salir del emulador.
+
+## La vista del teclado
+![](https://lh3.googleusercontent.com/czvxB_C-gsCHqmwG-vtALdLo0ZQsWhbndWoYsHGYAZNO4cs9qBGSuHBUbv-_-_1Ga-6UV3Pe3NZaGlPBK2qvfmn4TViCP_SNfjNGoz1dpfQrc0EG65_Ztsfvb4jT0PfXYPY87vg6AQ=w2400)
+
+La vista del teclado es un teclado virtual practicable con el ratón, que nos ayudará cuando no recordamos donde están cada uno de los comandos del Spectrum.
+Es una vista que tiene su utilidad, sobre todo, para los modelos que utilizan tokens, como el spectrum original.
+
+Cuando pulsamos las teclas CAPS SHIFT o SYMBOL SHIFT, dichas teclas cambiarán de color pasando a estar bloqueadas hasta que volvamos a pulsarlas, permitiendo de esta manera la pulsación simultanea de dichas teclas junto con otras del teclado.
+ 
