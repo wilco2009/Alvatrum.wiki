@@ -5,6 +5,8 @@ Alvatrum está integramente escrito en Pascal, (más específicamente en Free Pa
 
 Yo soy un entusiasta del Pascal. En mi opinión es un gran lenguaje de programación; es totalmente estructurado, potente y legible. Hoy en día no es muy popular, pero hace tiempo fue un duro rival para el C.
 
+# DESCRIPCION
+
 ## La ventana principal
 ![](https://lh3.googleusercontent.com/eTl4JvfN7q99LvhsYiRM10aWenEVAjyZRi_ZtgGv9S_psKF4QhvtcDtu_HA7ukONVRJoMQvbRkdAsHC_9TFWygIiS8M7FjSmC9qhZm2e_eqSxvS8FWOfTQYSjJz5Hb3BTiZ4328B1g=w640)
 
@@ -168,6 +170,8 @@ Para cargar archivos snapshoots (SP y Z80) utilizaremos los siguientes botones:
 
 ![](https://lh3.googleusercontent.com/VF0_k5705uieszmnze74Kh16TyUoHtuqedYCSho9zJ8n1fNcngUcieF5pfgzQ-UkwV-dA8AgZYHegsEJ8wXtRcD3LbGUv7Xw1zko6NYhc5QSmrHyEvzfakZBX4O14JaSC0YkelKEEw=w2400) Carga un archivo .Z80 o .SNA
 
+Otra opción para cargar snapshoots es arrastrar el archivo sobre la ventana del emulador.
+
 ### Vista de gestion de floppies
 ![](https://lh3.googleusercontent.com/WjIk0j3YlJUOvv5GZjMV6QuzQj8yjwqwYifMw-RyHR4HNaTchIF8rS_3SFNDahMk_Ox07IVrb4RpMaXetKekRsyV1xChSqKikBfkV8HYM8M7mREffkSCWed__T6K2Rp-UW7FBCP6VQ=w2400)
 
@@ -178,6 +182,8 @@ Podemos tanto leer como escribir sobre los discos, pero el formateo de los mismo
 Para evitar escrituras accidentales, existe la posibilidad de marcar la casilla "PROT" que equivale a activar la pestaña de protección del floppy.
 Las escrituras a disco se hacen sobre memoria RAM, por lo que si queremos que perduren después de cerrar el emulador, podemos pulsar el botón ![](https://lh3.googleusercontent.com/w-DcPwT6uSDa7OTqGIuee19K8An62IxRuY8X9EaDsEw-jpYfOY9UKyGP_e8Wa163Sf-BM_ZULD1clID8beBpwT6DlOzvHtARcVwH2OFQPywFXxlBhT51kNNyfLbA--Ibnt6EnDtoIQ=w2400) que volcará el contenido de la RAM en el archivo DSK seleccionado.
 De todas formas el sistema preguntará si deseamos guardar los cambios al salir del emulador.
+
+Como en los casos anteriores, también existe la posibilidad de arrastrar los archivos .DSK hasta cada una de las disqueteras.
 
 ## La vista del teclado
 ![](https://lh3.googleusercontent.com/czvxB_C-gsCHqmwG-vtALdLo0ZQsWhbndWoYsHGYAZNO4cs9qBGSuHBUbv-_-_1Ga-6UV3Pe3NZaGlPBK2qvfmn4TViCP_SNfjNGoz1dpfQrc0EG65_Ztsfvb4jT0PfXYPY87vg6AQ=w2400)
@@ -224,3 +230,8 @@ Si la casilla "Issue 2 behaviour" está marcada el puerto de entrada 254 se comp
 ## La vista de control de sonido
 
 ![](https://lh3.googleusercontent.com/zR-bVfY0wOLrJk-vgEcqrr___DFkHGXuZ2Nr6EcKD1ARzVm8zPwWqo5AO3i4rBu7GAoPOuGvJt2T59L-yAI_nNyntp9rA0DIX7xRDL3L3kOrBWyOvBF3pJzRcuD5NiloLqVcg_Qd8g=w2400)
+
+La vista de control de sonido recopila las opciones relacionadas con el audio.
+En esta vista podemos acceder a un mixer que nos permitirá regular el volumen de cada una de las fuentes de audio por separado.
+Adicionalmente también tenemos en esta vista una opción para desactivar/activar el sonido AY.
+
