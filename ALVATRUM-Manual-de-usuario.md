@@ -187,3 +187,6 @@ Es una vista que tiene su utilidad, sobre todo, para los modelos que utilizan to
 
 Cuando pulsamos las teclas CAPS SHIFT o SYMBOL SHIFT, dichas teclas cambiarán de color pasando a estar bloqueadas hasta que volvamos a pulsarlas, permitiendo de esta manera la pulsación simultanea de dichas teclas junto con otras del teclado.
  
+## La vista configuración
+
+## La vista de control de sonido
