@@ -189,4 +189,10 @@ Cuando pulsamos las teclas CAPS SHIFT o SYMBOL SHIFT, dichas teclas cambiarán d
  
 ## La vista configuración
 
+![](https://lh3.googleusercontent.com/qpdva_EdCCUOUgdMOjMGtYoYrsDuk4zEqc3bckKgRsLAv5WWnXXBOnxDTfP8JdvZaUribakv-egYYxf2kSCtHRX0ZOh2PB9MnX9VaaTelaqtHIu9oL3x0V05hY7BEgXTn5t5F7HE2g=w2400)
+
+En la vista de configuración podemos acceder a la configuración del joystick y a la del modelo de spectrum.
+
 ## La vista de control de sonido
+
+![](https://lh3.googleusercontent.com/zR-bVfY0wOLrJk-vgEcqrr___DFkHGXuZ2Nr6EcKD1ARzVm8zPwWqo5AO3i4rBu7GAoPOuGvJt2T59L-yAI_nNyntp9rA0DIX7xRDL3L3kOrBWyOvBF3pJzRcuD5NiloLqVcg_Qd8g=w2400)
