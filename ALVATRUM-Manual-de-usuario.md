@@ -116,6 +116,14 @@ equivale a la operación lógica:
 
 `((BC=$FFFF) AND (DE<>0)) OR (MEM(65535)=6)`
 
+El primer operando admite las siguientes posibilidades:
+- Registros de Z80: A,F,B,C,D,E,H,L,AF,BC,DE,HL,IX,IY,R,I,PC,SP
+- Contenido de memoria: MEM(XXXX), donde XXXX es una dirección de memoria, admite tanto valores en decimal como en hexadecimal anteponiendo la letra x.
+- Escritura a memoria: MEMW. Comprueba si se realiza una escritura en una dirección de memoria especificada en el segundo operando.
+- Escritura a memoria: MEMR. Comprueba si se realiza una lectura en una dirección de memoria especificada en el segundo operando.
+- Valor de puerto de entrada: IN(XXXX), donde XXXX es una dirección de puerto de entrada. Admite valores decimales y hexadecimales.
+- Valor de puerto de salida: OUT(XXXX), donde XXXX es una dirección de puerto de salida. Admite valores decimales y hexadecimales.
+
 Existe la posibilidad de desactivar una línea haciendo click sobre la primera casilla de la línea, tras lo que aparecerá el rótulo "OFF". Podremos volverla a activar, haciendo click de nuevo sobre ella.
 
 Así mismo disponemos de un botón para borrar la línea seleccionada y otro para insertar más líneas en caso de necesitarlas.
@@ -124,4 +132,41 @@ Así mismo disponemos de un botón para borrar la línea seleccionada y otro par
 ![](https://lh3.googleusercontent.com/ankxqBZSilAC4paQIw1gZ8fpnDmTHtrLNXGev9jBjlxFzspDveh6d0Y65RlNnWVbp5FZG7jnlUyKkFUxDtmUp4M5nQP40FfsVveemeNihAcu2UFoOkjajxewj500_l_nvRwooPG7PQ=w2400)
 
 Desde la vista de medios de almacenamiento podremos controlar la carga de programas desde cassette yo floppy disk.
+
+Para cambiar entre la vista de cassette y la de floppy utilizaremos los botones ![](https://lh3.googleusercontent.com/19YIxyArWoJH-rktISUHpbJfkOEnVRcPoQerrxf2O58DXQImZE0bwLoAgfHIjaJg_BpXjVZLbwkbSf53It31mMVLcTkM38rqzMVqxFqKLHxNGgbGj6mpAmaY3NHHtYJkE1oCAK_6Nw=w2400), aunque solo funcionarán en el caso de que el modelo de spectrum permita la utilición de floppies.
+
+### Vista del cassette
 Para los modelos que no soportan disquetera la vista por defecto será un computone, como el de la imagen anterior.
+Desde esta vista podremos cargar archivos .TAP o .TZX utilizando la botonera del computone. 
+Para insertar un cassette pulsaremos sobre el botón de "EJECT" y seleccionaremos el archivo deseado. A la derecha nos aparecerán los bloques presentes en dicho archivo.
+Una vez tenemos el cassette en el computone ya estaremos preparados para teclear el típico LOAD"" en el emulador y luego pulsar el botón de "PLAY".
+Podemos seleccionar cualquier bloque presente en la cinta haciendo click directamente sobre el o bien con la botonera del computone.
+
+La funcionalidad de los botones del computone es la siguiente:
+* REC - Utilizado junto con el boton PLAY nos permitirá salvar programas desde el spectrum
+* PLAY - Pondrá el computone en modo reproducción o grabación (si está pulsado el botón REC)
+* REW - Retrocede un bloque
+* FFW - Avanza un bloque
+* STOP - Desactiva el modo PLAY o REC activo en ese momento.
+* EJECT - Nos permite insertar un cassette o extraerlo.
+
+Adicionalmente los botones ![](https://lh3.googleusercontent.com/NqpnHVkV6mt8j26l0GGNuS5XOEsS21bGOTEfSbEqncpUmaNPmwaVCYpbk-KkpPxsmjY19PtwzvYEFTv7WHy7a9kzKbdzIScySn7hyQ94B7Pk14uOwQpcbripwqr1ZWmy5T77Ynvsfw=s45-p-k) y ![](https://lh3.googleusercontent.com/epOPag8DybzRlRaKgRHpQwWPaQh9F1ku8vRU4eULWaKtSyJdeaB1jTRqCdg-iWn4SUoWqIpSZkHo1cUM0XwjXbhdMzlZazt2cjev3BrDPV6X07-PunwuYihoR_3pBPhRbfa5MjI9LA=w2400) nos permitirán ir al principio y al final de la cinta respectivamente.
+
+En la botonera de abajo, además de los dos últimos botones citados, disponemos de tres botones adicionales que nos permitirán editar el contenido de la cinta.
+
+Si el archivo es un TAP (no sirve para los TZX), los botones ![](https://lh3.googleusercontent.com/xampbLsSflaGpzNj4FgFKMImp8kBWxHmWPq41trYCBQrwWVJHi8lnJ35tR0clCqUnrs-ktB8Gmrm7DZ6nDsUu1oMFnPA434Ni1LnP0hII4TB_qZMRVxSadvXKH3fZNNaqcnGTMLuqQ=w2400) y ![](https://lh3.googleusercontent.com/Mt9wU5KZvA998L99dblEJIBGVYudIIOE0oVWhrU_vRFiCBgCJ29jBgtfZHi2Kw9OqFDSesZTOb297Mo4jOY1RjRfAKzI4Xolj3l6DaY37OIC3AXqxzLLGuLoUcBnfLLw5rt39LukCA=w2400) nos permitirán mover un bloque hacia adelante o hacia atrás, mientras que el botón ![](https://lh3.googleusercontent.com/2ZaILNNL73A6ttXAjzSC4DPj3vCNiwhXA4JlyptYArepspoEE8zEVBzk5uqRi5PtlLCfQ__uYree07PAKWDq_WBlFcePApeXtKKHvthfnXbMyp0GrdaKEJi56rTBoHFd1PdwVv4J3g=w2400) nos permitirá borrar el bloque. 
+
+Otra manera que tenemos para insertar cintas en el computone es arrastrando un fichero TAP o TZX con el ratón.
+
+También podemos arrastrar archivos .BAS o .BIN hasta el computone. Si no tenemos cargada ninguna cinta, se creará una nueva cinta para lo que nos preguntará el nombre que deseamos darle. En el caso de que tengamos insertada una cinta, añadirá los archivos al final de dicha cinta convirtiéndolos al formato TAP.
+
+### Gestion de snapshoots
+
+Para cargar arrchivos snapshoots (SP y Z80) utilizaremos los siguientes botones:
+
+![](https://lh3.googleusercontent.com/xdYt_fuKbR5w6ulP597CghmVnapqM1wEFPTp_esLHBPAGn9BlxveNUG5gqbrLvVksWz-RjLI3olnRC7jOQXwxo3kOjQTsyyRztBzFEXHM2eUssykirC6amBlkM4SNhtOYVdHRGRLlQ=w2400) Hace un snapshoot del contenido de la memoria del spectrum en formato SNA
+
+![](https://lh3.googleusercontent.com/VF0_k5705uieszmnze74Kh16TyUoHtuqedYCSho9zJ8n1fNcngUcieF5pfgzQ-UkwV-dA8AgZYHegsEJ8wXtRcD3LbGUv7Xw1zko6NYhc5QSmrHyEvzfakZBX4O14JaSC0YkelKEEw=w2400) Carga un archivo .Z80 o .SNA
+
+
+
