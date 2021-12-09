@@ -215,6 +215,7 @@ Si seleccionamos como protocolo el User Joystick, el joystick seleccionado gener
 ### Selección del modelo de Spectrum
 
 ![](https://lh3.googleusercontent.com/ZsCJvrkX0n-uW4VK_NsgOzeIcEEm5pbEZqyoiNQaWFfpbbp3o_5mgNnY3BLSYdNo80lwtNe-PLkE9JaqUMtasrzQ3zhaYUr3o_HXMCMU6q1p_XsGOhdnWVdBLTa658ZRQ1BjqFdfiQ=w2400)
+
 Para cambiar el modelo de Spectrum, utilizaremos las flechas de seleccion presentes en la parte inferior de la imagen del modelo.
 Inmediatamente debajo podremos ver las ROMs que hay asignadas a ese modelo. Dichas ROMs se pueden cambiar haciendo click sobre el nombre de cada una de las ROMs.
 
