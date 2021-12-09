@@ -131,7 +131,7 @@ Así mismo disponemos de un botón para borrar la línea seleccionada y otro par
 ## La vista de medios de almacenamiento
 ![](https://lh3.googleusercontent.com/ankxqBZSilAC4paQIw1gZ8fpnDmTHtrLNXGev9jBjlxFzspDveh6d0Y65RlNnWVbp5FZG7jnlUyKkFUxDtmUp4M5nQP40FfsVveemeNihAcu2UFoOkjajxewj500_l_nvRwooPG7PQ=w2400)
 
-Desde la vista de medios de almacenamiento podremos controlar la carga de programas desde cassette yo floppy disk.
+Desde la vista de medios de almacenamiento podremos controlar la carga de programas desde cassette o floppy disk.
 
 Para cambiar entre la vista de cassette y la de floppy utilizaremos los botones ![](https://lh3.googleusercontent.com/19YIxyArWoJH-rktISUHpbJfkOEnVRcPoQerrxf2O58DXQImZE0bwLoAgfHIjaJg_BpXjVZLbwkbSf53It31mMVLcTkM38rqzMVqxFqKLHxNGgbGj6mpAmaY3NHHtYJkE1oCAK_6Nw=w2400), aunque solo funcionarán en el caso de que el modelo de spectrum permita la utilición de floppies.
 
@@ -162,11 +162,12 @@ También podemos arrastrar archivos .BAS o .BIN hasta el computone. Si no tenemo
 
 ### Gestion de snapshoots
 
-Para cargar arrchivos snapshoots (SP y Z80) utilizaremos los siguientes botones:
+Para cargar archivos snapshoots (SP y Z80) utilizaremos los siguientes botones:
 
 ![](https://lh3.googleusercontent.com/xdYt_fuKbR5w6ulP597CghmVnapqM1wEFPTp_esLHBPAGn9BlxveNUG5gqbrLvVksWz-RjLI3olnRC7jOQXwxo3kOjQTsyyRztBzFEXHM2eUssykirC6amBlkM4SNhtOYVdHRGRLlQ=w2400) Hace un snapshoot del contenido de la memoria del spectrum en formato SNA
 
 ![](https://lh3.googleusercontent.com/VF0_k5705uieszmnze74Kh16TyUoHtuqedYCSho9zJ8n1fNcngUcieF5pfgzQ-UkwV-dA8AgZYHegsEJ8wXtRcD3LbGUv7Xw1zko6NYhc5QSmrHyEvzfakZBX4O14JaSC0YkelKEEw=w2400) Carga un archivo .Z80 o .SNA
 
-
+### Gestion de discos
+![](https://lh3.googleusercontent.com/WjIk0j3YlJUOvv5GZjMV6QuzQj8yjwqwYifMw-RyHR4HNaTchIF8rS_3SFNDahMk_Ox07IVrb4RpMaXetKekRsyV1xChSqKikBfkV8HYM8M7mREffkSCWed__T6K2Rp-UW7FBCP6VQ=w2400)
 
