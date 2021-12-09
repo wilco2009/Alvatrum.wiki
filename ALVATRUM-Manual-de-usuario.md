@@ -191,7 +191,34 @@ Cuando pulsamos las teclas CAPS SHIFT o SYMBOL SHIFT, dichas teclas cambiarán d
 
 ![](https://lh3.googleusercontent.com/qpdva_EdCCUOUgdMOjMGtYoYrsDuk4zEqc3bckKgRsLAv5WWnXXBOnxDTfP8JdvZaUribakv-egYYxf2kSCtHRX0ZOh2PB9MnX9VaaTelaqtHIu9oL3x0V05hY7BEgXTn5t5F7HE2g=w2400)
 
-En la vista de configuración podemos acceder a la configuración del joystick y a la del modelo de spectrum.
+En la vista de configuración podemos seleccionar el modelo de spectrum a emular, cambiar las ROMs del sistema y acceder a la configuración del joystick.
+
+### Configuración del joystick
+![](https://lh3.googleusercontent.com/LPS37yOsZlJ9v5scus5AU_n9v4tnSO5n7bkNQ1UldikaAisLOlOLk_2T0avs_YteIt-lD92U_cKNWnSsWTdDmi0IAdsX8SXuFpoHI8OvBt6elA_pfHfS39EhHzaZ3FzRzy7T38X0oQ=w2400)
+
+La configuración del joystick nos permite seleccionar asignar hasta dos joysticks y seleccionar el protocolo del interface.
+
+En la sección "JoyProtocol" podremos seleccionar el protocolo de entre tres posibles:
+
+* Kempston: Seleccionando este protocolo podremos asignar unicamente el joystick de la izquierda.
+* Sinclair: Nos permite asignar los dos joysticks
+* User: Al igual que con el protocolo Kempston solo podremos asignar un joystick. Con este protocolo podremos simular con el joystick la pulsación de las teclas configuradas en el area "User Joystick".
+
+Una vez seleccionado el protocolo debemos asignar ese protocolo a uno (o dos) joysticks físicos. Para los protocolos de un solo joystick solo nos permitirá configurar el joystick izquierdo.
+Las tres opciones posibles de joystick físico son las siguientes:
+- Cursor: En este caso las teclas del cursor del PC + la tecla CTRL actuarán como un joystick físico. Ojo, normalmente las flechas del cursor están mapeadas a las teclas "SHIFT"+5,6,7,8, pero si tenemos activado el Cursor para que actue como joystick, para evitar conflictos, dejaran de estar mapeadas a dichas teclas.
+- Joystick 1, Joystick 2: Corresponden con joysticks físicos conectados al PC.
+
+Configuración del "User Joystick"
+Si seleccionamos como protocolo el User Joystick, el joystick seleccionado generará pulsaciones sobre las teclas que tengamos seleccionadas en el cuadro "User joystick". Podremos modificar las teclas configuradas haciendo click en cada una de las direcciones seguido de la pulsación de la tecla que queramos asignar a esa dirección.
+
+### Selección del modelo de Spectrum
+
+![](https://lh3.googleusercontent.com/ZsCJvrkX0n-uW4VK_NsgOzeIcEEm5pbEZqyoiNQaWFfpbbp3o_5mgNnY3BLSYdNo80lwtNe-PLkE9JaqUMtasrzQ3zhaYUr3o_HXMCMU6q1p_XsGOhdnWVdBLTa658ZRQ1BjqFdfiQ=w2400)
+Para cambiar el modelo de Spectrum, utilizaremos las flechas de seleccion presentes en la parte inferior de la imagen del modelo.
+Inmediatamente debajo podremos ver las ROMs que hay asignadas a ese modelo. Dichas ROMs se pueden cambiar haciendo click sobre el nombre de cada una de las ROMs.
+
+Si la casilla "Issue 2 behaviour" está marcada el puerto de entrada 254 se comportará tal y como lo hace en el Spectrum Issue 2, esto es relevante en algunos juegos como el Abu Simbel Profanation.
 
 ## La vista de control de sonido
 
