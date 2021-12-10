@@ -42,7 +42,7 @@ De izquierda a derecha la funcionalidad de los botones de la barra inferior es l
 
 De arriba a abajo la funcionalidad de los botones de la barra lateral es la siguiente:
 
-![](https://lh3.googleusercontent.com/zzu9gGCgAFul3wyHYJ2SDGjZEMHkWxVZTjtiAuCUFZs3i-335qGhYVrw17dYdWvU6Z0x2TIuwl6e7o_Xx-TdDHerwulQ2X-H86IUiRBAHwjQEe2qXhf6W7ZsQQf0xatZad0ZrungFQ=w640) Mostrar/Ocultar la ventana de emulación
+![](https://lh3.googleusercontent.com/zzu9gGCgAFul3wyHYJ2SDGjZEMHkWxVZTjtiAuCUFZs3i-335qGhYVrw17dYdWvU6Z0x2TIuwl6e7o_Xx-TdDHerwulQ2X-H86IUiRBAHwjQEe2qXhf6W7ZsQQf0xatZad0ZrungFQ=w640) Mostrar/Ocultar la ventana de depuración
 
 ![](https://lh3.googleusercontent.com/fsWSwNkjeUPm5O0L1enO-c9OzSnJnKXRdYqos9QztjAy64MHdnArGrDhI6Z5atZrbYkY9gUWoSAXKYHgQcHo5XT3VI08ulAEc6LdG0kK8517TnpRdrWPKdtuv2ViEdmbslUeZoG2wg=w640) Mostrar/Ocultar la ventana de medios de almacenamiento. Nos permitirá acceder al computone o la disquetera.
 
