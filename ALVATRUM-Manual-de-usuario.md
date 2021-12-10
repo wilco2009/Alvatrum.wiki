@@ -1,9 +1,9 @@
 # INTRODUCCION
 ## ¿Qué es Alvatrum?
 Alvatrum es tan sólo otro emulador de Spectrum más. No tiene nada especial excepto por el hecho de que está escrito para mi satisfacción personal, y espero que lo disfrutes si decides probarlo.
-Alvatrum está integramente escrito en Pascal, (más específicamente en Free Pascal + Lazarus). ¿Porqué? simplemente porque es mi lenguaje favorito.
+Alvatrum está íntegramente escrito en Pascal, (más específicamente en Free Pascal + Lazarus). ¿Porqué? simplemente porque es mi lenguaje favorito.
 
-Yo soy un entusiasta del Pascal. En mi opinión es un gran lenguaje de programación; es totalmente estructurado, potente y legible. Hoy en día no es muy popular, pero hace tiempo fue un duro rival para el C.
+Yo soy un entusiasta del Pascal. En mi opinión, el Pascal es un gran lenguaje de programación; es totalmente estructurado, potente y legible, y en concreto Free Pascal es una potentísima implementación, presente para múltiples plataformas.
 
 # DESCRIPCION
 
