@@ -54,6 +54,7 @@ De arriba a abajo la funcionalidad de los botones de la barra lateral es la sigu
 
 ## La vista de depuración
 
+Para poder operar con cualquiera de las opciones de depuración, lo primero que debemos hacer es pausar la emulación para que este entre en modo depuración. 
 La vista de depuración consiste en dos partes. La parte superior es común para todas las vistas y muestra el estado de los registros del Z80, el contenido de la pila y la instrucción actual, mientras que la parte inferior es seleccionable mediante los botones 1 al 4 que hay en la parte derecha de la pantalla. Usando estos botones podemos acceder a un total de cuatro vistas: Visor de memoria, Monitor de estado, Visor de instrucciones, Breakpoints.
 
 Adicionalmente, pinchando con el ratón en el valor de cualquier registro podremos modificar su valor a voluntad.
@@ -75,6 +76,8 @@ Abajo de las dos áreas anteriores nos encontramos con el visualizador/editor de
 
 Podemos elegir el origen de la visualización haciendo uso del panel que encontramos a la derecha del visualizador:
 
+![](https://lh3.googleusercontent.com/TzQ51E3iZjPIcvIlw3uQDKJoehWOm0zrXLQF0hBNCVIUqWw-xDeEy_J6UWqa4bkgiwJRWxDSbbp8lyQSZzBE48874QcgNX-36VY0fq4Evui2XR0dXeTthHmau5UU2NAGzaqkyQWZEA=w640)
+
 * Si tenemos seleccionada la opción PTR, el visualizador comenzará en la dirección que asignemos en el cuadro de arriba del panel (recordemos que los numeros los pondremos en decimal o en hexadecimal anteponiendo la letra "x").
 * Si seleccionamos la opción IX, el visualizador comenzará a partir de la dirección resultante de restar 127 al contenido del registro IX
 * Si seleccionamos la opción IY, el visualizador comenzará a partir de la dirección resultante de restar 127 al contenido del registro IY
@@ -85,11 +88,9 @@ También podremos cambiar el origen del visor de memoria pinchando sobre las eti
 
 En la parte inferior de este panel, podemos encontrar dos casillas de selección:
 * La casilla ASCII nos cambiará entre modo de visualización hexadecimal y de texto
-* Si tenemos marcada la opción WRITE, podremos modificar el contenido de las posiciones de memoria visualizadas.
+* La opción WRITE nos permitirá modificar el contenido de las posiciones de memoria visualizadas.
 
 ### Monitor de estado
-
-![](https://lh3.googleusercontent.com/TzQ51E3iZjPIcvIlw3uQDKJoehWOm0zrXLQF0hBNCVIUqWw-xDeEy_J6UWqa4bkgiwJRWxDSbbp8lyQSZzBE48874QcgNX-36VY0fq4Evui2XR0dXeTthHmau5UU2NAGzaqkyQWZEA=w640)
 
 En la vista del monitor de estado podremos acceder a determinadas informaciones relativas al hardware, como son los bancos de memoria seleccionados, el estado del motor del floppy, o los últimos valores enviados o leidos de los puertos más comunes.
 
@@ -135,18 +136,18 @@ Así mismo disponemos de un botón para borrar la línea seleccionada y otro par
 
 Desde la vista de medios de almacenamiento podremos controlar la carga de programas desde cassette o floppy disk.
 
-Para cambiar entre la vista de cassette y la de floppy utilizaremos los botones ![](https://lh3.googleusercontent.com/19YIxyArWoJH-rktISUHpbJfkOEnVRcPoQerrxf2O58DXQImZE0bwLoAgfHIjaJg_BpXjVZLbwkbSf53It31mMVLcTkM38rqzMVqxFqKLHxNGgbGj6mpAmaY3NHHtYJkE1oCAK_6Nw=w2400), aunque solo funcionarán en el caso de que el modelo de spectrum permita la utilición de floppies.
+Para cambiar entre la vista de cassette y la de floppy utilizaremos los botones ![](https://lh3.googleusercontent.com/19YIxyArWoJH-rktISUHpbJfkOEnVRcPoQerrxf2O58DXQImZE0bwLoAgfHIjaJg_BpXjVZLbwkbSf53It31mMVLcTkM38rqzMVqxFqKLHxNGgbGj6mpAmaY3NHHtYJkE1oCAK_6Nw=w2400), aunque solo funcionarán en el caso de que el modelo de spectrum permita la utilización de floppies.
 
 ### Vista del cassette
-Para los modelos que no soportan disquetera la vista por defecto será un computone, como el de la imagen anterior.
+Para los modelos que no soportan disquetera la vista por defecto será un computone como el de la imagen anterior.
 Desde esta vista podremos cargar archivos .TAP o .TZX utilizando la botonera del computone. 
 Para insertar un cassette pulsaremos sobre el botón de "EJECT" y seleccionaremos el archivo deseado. A la derecha nos aparecerán los bloques presentes en dicho archivo.
 Una vez tenemos el cassette en el computone ya estaremos preparados para teclear el típico LOAD"" en el emulador y luego pulsar el botón de "PLAY".
-Podemos seleccionar cualquier bloque presente en la cinta haciendo click directamente sobre el o bien con la botonera del computone.
+Podemos seleccionar cualquier bloque presente en la cinta haciendo click directamente sobre él o bien utilizando la botonera del computone.
 
 La funcionalidad de los botones del computone es la siguiente:
 * REC - Utilizado junto con el boton PLAY nos permitirá salvar programas desde el spectrum
-* PLAY - Pondrá el computone en modo reproducción o grabación (si está pulsado el botón REC)
+* PLAY - Pondrá el computone en modo reproducción (o grabación si está pulsado el botón REC)
 * REW - Retrocede un bloque
 * FFW - Avanza un bloque
 * STOP - Desactiva el modo PLAY o REC activo en ese momento.
@@ -162,15 +163,15 @@ Otra manera que tenemos para insertar cintas en el computone es arrastrando un f
 
 También podemos arrastrar archivos .BAS o .BIN hasta el computone. Si no tenemos cargada ninguna cinta, se creará una nueva cinta para lo que nos preguntará el nombre que deseamos darle. En el caso de que tengamos insertada una cinta, añadirá los archivos al final de dicha cinta convirtiéndolos al formato TAP.
 
-### Gestion de snapshoots
+### Gestion de snapshots
 
-Para cargar archivos snapshoots (SP y Z80) utilizaremos los siguientes botones:
+Para cargar archivos "snapshots" (SP y Z80) utilizaremos los siguientes botones:
 
-![](https://lh3.googleusercontent.com/xdYt_fuKbR5w6ulP597CghmVnapqM1wEFPTp_esLHBPAGn9BlxveNUG5gqbrLvVksWz-RjLI3olnRC7jOQXwxo3kOjQTsyyRztBzFEXHM2eUssykirC6amBlkM4SNhtOYVdHRGRLlQ=w2400) Hace un snapshoot del contenido de la memoria del spectrum en formato SNA
+![](https://lh3.googleusercontent.com/xdYt_fuKbR5w6ulP597CghmVnapqM1wEFPTp_esLHBPAGn9BlxveNUG5gqbrLvVksWz-RjLI3olnRC7jOQXwxo3kOjQTsyyRztBzFEXHM2eUssykirC6amBlkM4SNhtOYVdHRGRLlQ=w2400) Hace un snapshot del contenido de la memoria del spectrum en formato SNA
 
 ![](https://lh3.googleusercontent.com/VF0_k5705uieszmnze74Kh16TyUoHtuqedYCSho9zJ8n1fNcngUcieF5pfgzQ-UkwV-dA8AgZYHegsEJ8wXtRcD3LbGUv7Xw1zko6NYhc5QSmrHyEvzfakZBX4O14JaSC0YkelKEEw=w2400) Carga un archivo .Z80 o .SNA
 
-Otra opción para cargar snapshoots es arrastrar el archivo sobre la ventana del emulador.
+Otra opción para cargar snapshots es arrastrar el archivo sobre la ventana del emulador.
 
 ### Vista de gestion de floppies
 ![](https://lh3.googleusercontent.com/WjIk0j3YlJUOvv5GZjMV6QuzQj8yjwqwYifMw-RyHR4HNaTchIF8rS_3SFNDahMk_Ox07IVrb4RpMaXetKekRsyV1xChSqKikBfkV8HYM8M7mREffkSCWed__T6K2Rp-UW7FBCP6VQ=w2400)
@@ -178,9 +179,12 @@ Otra opción para cargar snapshoots es arrastrar el archivo sobre la ventana del
 La vista de gestion de floppies incorpora dos disqueteras (A y B), aunque tenemos la opción de "desconectar" la disquetera B haciendo click sobre la casilla "EN".
 
 Podemos insertar un disco (o expulsarlo) en cualquiera de las dos disqueteras pulsando sobre el botón de expulsar el disco de la disquetera.
+
 Podemos tanto leer como escribir sobre los discos, pero el formateo de los mismos no está emulado, por ahora.
+
 Para evitar escrituras accidentales, existe la posibilidad de marcar la casilla "PROT" que equivale a activar la pestaña de protección del floppy.
-Las escrituras a disco se hacen sobre memoria RAM, por lo que si queremos que perduren después de cerrar el emulador, podemos pulsar el botón ![](https://lh3.googleusercontent.com/w-DcPwT6uSDa7OTqGIuee19K8An62IxRuY8X9EaDsEw-jpYfOY9UKyGP_e8Wa163Sf-BM_ZULD1clID8beBpwT6DlOzvHtARcVwH2OFQPywFXxlBhT51kNNyfLbA--Ibnt6EnDtoIQ=w2400) que volcará el contenido de la RAM en el archivo DSK seleccionado.
+
+Las escrituras a disco se hacen sobre memoria RAM, por lo que si queremos que perduren después de cerrar el emulador podemos pulsar el botón ![](https://lh3.googleusercontent.com/w-DcPwT6uSDa7OTqGIuee19K8An62IxRuY8X9EaDsEw-jpYfOY9UKyGP_e8Wa163Sf-BM_ZULD1clID8beBpwT6DlOzvHtARcVwH2OFQPywFXxlBhT51kNNyfLbA--Ibnt6EnDtoIQ=w2400) que volcará el contenido de la RAM en el archivo DSK seleccionado.
 De todas formas el sistema preguntará si deseamos guardar los cambios al salir del emulador.
 
 Como en los casos anteriores, también existe la posibilidad de arrastrar los archivos .DSK hasta cada una de las disqueteras.
@@ -211,18 +215,21 @@ En la sección "JoyProtocol" podremos seleccionar el protocolo de entre tres pos
 * User: Al igual que con el protocolo Kempston solo podremos asignar un joystick. Con este protocolo podremos simular con el joystick la pulsación de las teclas configuradas en el area "User Joystick".
 
 Una vez seleccionado el protocolo debemos asignar ese protocolo a uno (o dos) joysticks físicos. Para los protocolos de un solo joystick solo nos permitirá configurar el joystick izquierdo.
+
 Las tres opciones posibles de joystick físico son las siguientes:
-- Cursor: En este caso las teclas del cursor del PC + la tecla CTRL actuarán como un joystick físico. Ojo, normalmente las flechas del cursor están mapeadas a las teclas "SHIFT"+5,6,7,8, pero si tenemos activado el Cursor para que actue como joystick, para evitar conflictos, dejaran de estar mapeadas a dichas teclas.
-- Joystick 1, Joystick 2: Corresponden con joysticks físicos conectados al PC.
+* Cursor: En este caso las teclas del cursor del PC + la tecla CTRL actuarán como un joystick físico. Ojo, normalmente las flechas del cursor están mapeadas a las teclas "SHIFT"+5,6,7,8, pero si tenemos activado el Cursor para que actue como joystick, para evitar conflictos, dejaran de estar mapeadas a dichas teclas.
+
+* Joystick 1 y Joystick 2: Corresponden con joysticks físicos conectados al PC.
 
 Configuración del "User Joystick"
-Si seleccionamos como protocolo el User Joystick, el joystick seleccionado generará pulsaciones sobre las teclas que tengamos seleccionadas en el cuadro "User joystick". Podremos modificar las teclas configuradas haciendo click en cada una de las direcciones seguido de la pulsación de la tecla que queramos asignar a esa dirección.
+Si seleccionamos como protocolo el User Joystick, el joystick seleccionado generará pulsaciones sobre las teclas que tengamos configuradas en el cuadro "User joystick". Podremos modificar las teclas configuradas haciendo click en cada una de las direcciones seguido de la pulsación de la tecla que queramos asignar a esa dirección.
 
 ### Selección del modelo de Spectrum
 
 ![](https://lh3.googleusercontent.com/ZsCJvrkX0n-uW4VK_NsgOzeIcEEm5pbEZqyoiNQaWFfpbbp3o_5mgNnY3BLSYdNo80lwtNe-PLkE9JaqUMtasrzQ3zhaYUr3o_HXMCMU6q1p_XsGOhdnWVdBLTa658ZRQ1BjqFdfiQ=w2400)
 
-Para cambiar el modelo de Spectrum, utilizaremos las flechas de seleccion presentes en la parte inferior de la imagen del modelo.
+Para cambiar el modelo de Spectrum, utilizaremos las flechas de seleccion presentes junto a la imagen del modelo.
+
 Inmediatamente debajo podremos ver las ROMs que hay asignadas a ese modelo. Dichas ROMs se pueden cambiar haciendo click sobre el nombre de cada una de las ROMs.
 
 Si la casilla "Issue 2 behaviour" está marcada el puerto de entrada 254 se comportará tal y como lo hace en el Spectrum Issue 2, esto es relevante en algunos juegos como el Abu Simbel Profanation.
@@ -232,6 +239,8 @@ Si la casilla "Issue 2 behaviour" está marcada el puerto de entrada 254 se comp
 ![](https://lh3.googleusercontent.com/zR-bVfY0wOLrJk-vgEcqrr___DFkHGXuZ2Nr6EcKD1ARzVm8zPwWqo5AO3i4rBu7GAoPOuGvJt2T59L-yAI_nNyntp9rA0DIX7xRDL3L3kOrBWyOvBF3pJzRcuD5NiloLqVcg_Qd8g=w2400)
 
 La vista de control de sonido recopila las opciones relacionadas con el audio.
+
 En esta vista podemos acceder a un mixer que nos permitirá regular el volumen de cada una de las fuentes de audio por separado.
+
 Adicionalmente también tenemos en esta vista una opción para desactivar/activar el sonido AY.
 
