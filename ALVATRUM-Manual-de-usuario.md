@@ -23,7 +23,7 @@ Para poner el foco en la zona de emulación simplemente deberemos pinchar sobre 
 
 De izquierda a derecha la funcionalidad de los botones de la barra inferior es la siguiente:
 
-![](https://lh3.googleusercontent.com/gk8Jm0JYuWS0ZGNHG8sMFxS7ekA_CnoacIxbouQ0L9ab3x9LEQa2Jo9CmdIvKT_l_XHA-Ds7c4MpcAQOUCeldhdx3WFIFL7xA9oojFWlZgKsdpNC58Vab5ecDMz0MC7RRUfu5NaiXA=w640) ![](https://lh3.googleusercontent.com/ODddqGL0qLd6W8y5zU7lmPS9BfkJZt-NiLY_WSVi7Pb9PGg4fpr1n45kjtDizpBysy1FEa4KaGWrbMnUinNJ9J7MYQgJO7624wxl_JbUwYwQsVITJzZtG2wpJJNJL0-qBhVg_UbZUw=w640) Pausar la emulación y entrar en modo depuración / reiniciar la emulación
+![](https://lh3.googleusercontent.com/gk8Jm0JYuWS0ZGNHG8sMFxS7ekA_CnoacIxbouQ0L9ab3x9LEQa2Jo9CmdIvKT_l_XHA-Ds7c4MpcAQOUCeldhdx3WFIFL7xA9oojFWlZgKsdpNC58Vab5ecDMz0MC7RRUfu5NaiXA=w640) ![](https://lh3.googleusercontent.com/ODddqGL0qLd6W8y5zU7lmPS9BfkJZt-NiLY_WSVi7Pb9PGg4fpr1n45kjtDizpBysy1FEa4KaGWrbMnUinNJ9J7MYQgJO7624wxl_JbUwYwQsVITJzZtG2wpJJNJL0-qBhVg_UbZUw=w640) Pausar  / reiniciar la emulación.
 
 ![](https://lh3.googleusercontent.com/__Wv9mRZw8GBB4ZKwFO8tUalB4n5e0q4OcCLiL778Ag2RnUIEPe5j3D1FFKDrXvlde__Kqqme7X1KhLjg0DmH_wMxEj_oEJBJq53mv9m_1AOIZ5aIHGNOUCszMlDbUpJhVox4L15Jg=w640) Hacer un reset
 
