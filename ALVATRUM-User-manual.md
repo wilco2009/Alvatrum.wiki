@@ -8,7 +8,7 @@ Yo soy un entusiasta del Pascal. En mi opinión, el Pascal es un gran lenguaje d
 # DESCRIPCION
 
 ## La ventana principal
-![](https://lh3.googleusercontent.com/eTl4JvfN7q99LvhsYiRM10aWenEVAjyZRi_ZtgGv9S_psKF4QhvtcDtu_HA7ukONVRJoMQvbRkdAsHC_9TFWygIiS8M7FjSmC9qhZm2e_eqSxvS8FWOfTQYSjJz5Hb3BTiZ4328B1g=w640)
+![](https://lh3.googleusercontent.com/4eMes9rorNgZ9QrtRKFLmrxhPI9zoFEWozfjSpqweNgXh2xlhWiWQ_p0QLTVfGqFwy04IsFE-gf8TyI1l4fqnOLxU8h3psHMlfkbNG5WfJ7qxVoqhkIh02BeVBaXW8VqBjKgPwLhVg=w2400)
 
 En la pantalla principal podemos distinguir tres zonas principales:
 * El área de emulación: Zona donde se ejecuta la emulación de spectrum
@@ -19,23 +19,23 @@ Notese el recuadro de puntos que se puede ver alrededor de la zona de emulación
 Para poner el foco en la zona de emulación simplemente deberemos pinchar sobre esta.
 
 ### La botonera inferior
-![](https://lh3.googleusercontent.com/5zuYT6K57XUJV2gDa6sp-JxnxOTn2pBN6lHQLkLaWzcbr5dwVLOWZzDW99bzcl69ZidENfc6L_tYNLhAs1XicvByHfa1W3Seh5Q0kOvv_QYcWuwCos12-Ublj2mxdrYNbrMcuGXM5A=w640)
+![](https://lh3.googleusercontent.com/hVgHmJeahvJNFCKZk7e4AVkKL5W5hqz0ZqRKIltA5fxUtt1R4yZMpzYSUbtnIvX9GDZqu-CEMG4SN2g7D-N0ZYIRCHUiU-i-3K7fkPmrQ2OhDvwo4RRluVGja4IzD95_T0XUpMclLA=w2400)
 
 De izquierda a derecha la funcionalidad de los botones de la barra inferior es la siguiente:
 
-![](https://lh3.googleusercontent.com/gk8Jm0JYuWS0ZGNHG8sMFxS7ekA_CnoacIxbouQ0L9ab3x9LEQa2Jo9CmdIvKT_l_XHA-Ds7c4MpcAQOUCeldhdx3WFIFL7xA9oojFWlZgKsdpNC58Vab5ecDMz0MC7RRUfu5NaiXA=w640) ![](https://lh3.googleusercontent.com/ODddqGL0qLd6W8y5zU7lmPS9BfkJZt-NiLY_WSVi7Pb9PGg4fpr1n45kjtDizpBysy1FEa4KaGWrbMnUinNJ9J7MYQgJO7624wxl_JbUwYwQsVITJzZtG2wpJJNJL0-qBhVg_UbZUw=w640) Pausar  / reiniciar la emulación.
+![](https://lh3.googleusercontent.com/gk8Jm0JYuWS0ZGNHG8sMFxS7ekA_CnoacIxbouQ0L9ab3x9LEQa2Jo9CmdIvKT_l_XHA-Ds7c4MpcAQOUCeldhdx3WFIFL7xA9oojFWlZgKsdpNC58Vab5ecDMz0MC7RRUfu5NaiXA=w640) ![](https://lh3.googleusercontent.com/ODddqGL0qLd6W8y5zU7lmPS9BfkJZt-NiLY_WSVi7Pb9PGg4fpr1n45kjtDizpBysy1FEa4KaGWrbMnUinNJ9J7MYQgJO7624wxl_JbUwYwQsVITJzZtG2wpJJNJL0-qBhVg_UbZUw=w640) Pausar  / reiniciar la emulación (F9).
 
-![](https://lh3.googleusercontent.com/__Wv9mRZw8GBB4ZKwFO8tUalB4n5e0q4OcCLiL778Ag2RnUIEPe5j3D1FFKDrXvlde__Kqqme7X1KhLjg0DmH_wMxEj_oEJBJq53mv9m_1AOIZ5aIHGNOUCszMlDbUpJhVox4L15Jg=w640) Hacer un reset
+![](https://lh3.googleusercontent.com/QWnEVJXRNIm6YiysCcwvVTiXr9k6IKTkJFdfRfpBXXN04CcZkkZRAWcRQE_mfQQYSQguD8lapc72vqk6ygvzuqogt49QKsQqpYKZo3vWQnnfJPHOnrdZgEqgkk_JE_D-X0yt1dd8KQ=w2400) Hacer un reset
 
-![](https://lh3.googleusercontent.com/mO40JRxdre-w4SiA4wPaELJLTYicnxjnj4tGizEv2gtyMvTNitxHcXfzHe9SgzKYNrvknHPnU-CKMjlaXM9BgtMLXO2LaJMR7Y1jKZULAph-jSP-nyjNvRV1NL-DRsDAEJs2SANyCA=w640) Avanzar una instrucción (En modo depuración)
+![](https://lh3.googleusercontent.com/mO40JRxdre-w4SiA4wPaELJLTYicnxjnj4tGizEv2gtyMvTNitxHcXfzHe9SgzKYNrvknHPnU-CKMjlaXM9BgtMLXO2LaJMR7Y1jKZULAph-jSP-nyjNvRV1NL-DRsDAEJs2SANyCA=w640) Avanzar una instrucción (En modo depuración) (F8)
 
-![](https://lh3.googleusercontent.com/qNaM0jvHy6zt7kwmfRBHqQzGHK4fx3GoL96BjN2GpjRRmTScyCA00u7jPT00hqFRfUHSQdT9NMJtyozrIExWvU-tGD7-fqJtTtzQSRIbNoL71NUEq0qomGcKDlG9VviNic6VtMfTZA=w640) Ejecutar hasta la siguiente instrucción, pasando de largo subrutinas y saltos.
+![](https://lh3.googleusercontent.com/qNaM0jvHy6zt7kwmfRBHqQzGHK4fx3GoL96BjN2GpjRRmTScyCA00u7jPT00hqFRfUHSQdT9NMJtyozrIExWvU-tGD7-fqJtTtzQSRIbNoL71NUEq0qomGcKDlG9VviNic6VtMfTZA=w640) Ejecutar hasta la siguiente instrucción, pasando de largo subrutinas y saltos. (F7)
 
-![](https://lh3.googleusercontent.com/ArLYzYRcenoBUzL2qCHZS6fVHqQptlGzRM_91xiHqLmGAbY35VgyFU4iibezn-iKtHraPyXeHg7uIzkATCBFWmivVqTBSf0hcJMhMm5j8wxyltucOjuYk80zMT8LkVbvGyDxgk2OMQ=s48-p-k) Zoom out
+![](https://lh3.googleusercontent.com/ArLYzYRcenoBUzL2qCHZS6fVHqQptlGzRM_91xiHqLmGAbY35VgyFU4iibezn-iKtHraPyXeHg7uIzkATCBFWmivVqTBSf0hcJMhMm5j8wxyltucOjuYk80zMT8LkVbvGyDxgk2OMQ=s48-p-k) Zoom out (Pg Dn)
 
-![](https://lh3.googleusercontent.com/lDDb-YsbaBvoNS79feKKlsrXVtjqDL6-clxcS_ET4Ws-d8fyA_ZrD_9DtIowetI_LaHzOaGcoyy5dRb6MnTdiluwj8qa109IJy_z16reo6DbpeOFkYeXJdRuQvwTcYo8xJ9aTD6sEA=w640) Zoom In
+![](https://lh3.googleusercontent.com/lDDb-YsbaBvoNS79feKKlsrXVtjqDL6-clxcS_ET4Ws-d8fyA_ZrD_9DtIowetI_LaHzOaGcoyy5dRb6MnTdiluwj8qa109IJy_z16reo6DbpeOFkYeXJdRuQvwTcYo8xJ9aTD6sEA=w640) Zoom In (Pg Up)
 
-![](https://lh3.googleusercontent.com/SZhb0-BGVDZN_jZ1oGwPK8dPE9qA3J2ucd52QbRCdPG4kTMukhO6SlNy4YB56fJAt5t_phQTmos-JE34dvJnJ5qcOO38fMarAeC6CqhWJLPRVy83DeZ20l9KKoU3_52C5n9ocSkAfg=w640) Refrescar la ventana de emulación.
+![](https://lh3.googleusercontent.com/5XaDSk4-JVWzUdHuJa_0f43cu1U6qsHqYccD_0kPO69MbrQ5LktKzDKGuw9zFwJ_WNN3AmZY5w0FGdQ6qr3pb0UmrbNnQiKZ50gAtPSOWlopqcwuL6WgNoWvOAJ3sui-_x_yliVqCg=w2400) Cambiar a pantalla completa (Para pasar de nuevo a modo ventana pulsar F11)
 
 ### La botonera lateral
 ![](https://lh3.googleusercontent.com/LlmRbjMyOWzJf8xSY1YXRS4sk-fiJXK0fIxVUbNfkQbqlalGJcltjyyUJsvl2mldWuI38j4fNeWywxlz68MFSZsOZOqC5ZsLSOi44cPRFDCcgqq4dTbXdAg33TMGDfXbrZxPKJeu2w=w640)
@@ -199,7 +199,7 @@ Cuando pulsamos las teclas CAPS SHIFT o SYMBOL SHIFT, dichas teclas cambiarán d
  
 ## La vista configuración
 
-![](https://lh3.googleusercontent.com/qpdva_EdCCUOUgdMOjMGtYoYrsDuk4zEqc3bckKgRsLAv5WWnXXBOnxDTfP8JdvZaUribakv-egYYxf2kSCtHRX0ZOh2PB9MnX9VaaTelaqtHIu9oL3x0V05hY7BEgXTn5t5F7HE2g=w2400)
+![](https://lh3.googleusercontent.com/efdoUoR3CfW421o9lt71DQ4LRhgZXWzLj7AwqdmVE4IljZtoh3Fojp4fOMZJ3T8h6itrCM7HVghrJEVpy0zFslqu094QApiOajQXd8cxjwBzA1iEOH2KqqOXmEEVHcUuowpK99WlNw=w2400)
 
 En la vista de configuración podemos seleccionar el modelo de spectrum a emular, cambiar las ROMs del sistema y acceder a la configuración del joystick.
 
@@ -233,6 +233,7 @@ Para cambiar el modelo de Spectrum, utilizaremos las flechas de seleccion presen
 Inmediatamente debajo podremos ver las ROMs que hay asignadas a ese modelo. Dichas ROMs se pueden cambiar haciendo click sobre el nombre de cada una de las ROMs.
 
 Si la casilla "Issue 2 behaviour" está marcada el puerto de entrada 254 se comportará tal y como lo hace en el Spectrum Issue 2, esto es relevante en algunos juegos como el Abu Simbel Profanation.
+Por último, si la casilla "Keep Aspect Ratio" está marcada y estamos en modo pantalla completa o la ventana está maximizada, se mantendrá la relación de aspecto original (4:3), rellenándose el resto de la pantalla con el color seleccionado. En caso de estar desmarcada se rellenará completamente la pantalla con la imagen de emulación.
 
 ## La vista de control de sonido
 
